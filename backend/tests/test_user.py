@@ -18,7 +18,7 @@ db._session = sessionmaker(autocommit=False, autoflush=False, bind=db.engine)
 Base.metadata.create_all(bind=db.engine)
 
 client = TestClient(app)
-URL = "/api/v1/user"
+URL = "/ТВОЙ_PREFIX"
 
 def test_crud():
     # Create
